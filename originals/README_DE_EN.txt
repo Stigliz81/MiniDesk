@@ -1,5 +1,5 @@
-Originaldateien unverändert / Original files unchanged.
+MiniDesk 1.1 • Desktopbeispiele / Desktop examples
 
-Das Dashboard ist eine bereitgestellte, anonymisierte/bearbeitete Beispieldarstellung mit teilweise fiktiven Hardware-/Netzwerkangaben. Die Wetterbilder sind bereitgestellte Beispielaufnahmen, keine aktuelle Vorhersage. Die Verwendung der bereitgestellten Bilder wurde vom Herausgeber bestätigt; eigenständige Rechte Dritter bleiben unberührt. Quellen: Open-Meteo / CC BY 4.0; Radar RainViewer; Kartendaten © OpenStreetMap contributors, https://www.openstreetmap.org/copyright ; für tatsächlich verwendetes GeoColour EUMETSAT / NASA, für MET-Bilder MET Norway / EUMETSAT. Die Beispiele werden nicht als neu abgerufene Livebilder ausgegeben.
+desktop-v11-de.png und desktop-v11-en.png kombinieren unveränderte native Gadgetansichten auf einem neutralen Hintergrund. Beispielnotizen und die farbige Landschaftsillustration sind für dieses Aufnahmeprofil erstellt. Wetterdaten sind historisch.
 
-The supplied dashboard is an edited/anonymised example with some fictional hardware/network data. Supplied weather examples are not current forecasts. The publisher approved use of the supplied images; independent third-party rights remain unaffected. Provider credits and links above accompany these unchanged files; they are not a claim of independently verified image provenance.
+desktop-v11-de.png and desktop-v11-en.png combine genuine native gadget views on a neutral background. The sample notes and landscape illustration were created for the screenshot profile. Weather data is historical.

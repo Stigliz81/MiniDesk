@@ -1,4 +1,4 @@
-# MiniDesk 1.1 – Open-source notices / Open-Source-Hinweise
+# MiniDesk 1.1.1 – Open-source notices / Open-Source-Hinweise
 
 No commercial Qt licence is assumed. Independent MiniDesk application code is proprietary freeware for private and professional use under the adopted [MiniDesk terms](MINIDESK_FREEWARE_DE_EN.md). Its source remains private. Third-party rights take precedence.
 
@@ -19,7 +19,7 @@ No commercial Qt licence is assumed. Independent MiniDesk application code is pr
 
 Qt/PySide6/Shiboken are separate shared libraries in `_internal`, with no application hash/signature lock. The chosen mechanism is LGPLv3 §4(d)(1): use ABI-compatible modified shared libraries in the same paths. Library modification and reverse engineering to debug such modifications are expressly permitted; later project terms must preserve these rights. This mechanism does not by itself require disclosure of independent MiniDesk application code. No claim of a tested custom rebuilt DLL or byte-reproducible build is made.
 
-The exact five official 6.12.0 source archives (qtbase, qtsvg, qtimageformats, qtwebsockets, pyside-setup including Shiboken) are locally available, verified against official SHA-256 files, and include upstream build instructions/scripts. A separate free `MiniDesk_1.1_LGPL_Sources.zip` is prepared as a release asset alongside the binary ZIP. It must actually be accessible at the same release before public binary distribution. No fictional multi-year written source offer is made.
+The exact five official 6.12.0 source archives (qtbase, qtsvg, qtimageformats, qtwebsockets, pyside-setup including Shiboken) are locally available, verified against official SHA-256 files, and include upstream build instructions/scripts. A separate free `MiniDesk_1.1.1_LGPL_Sources.zip` is prepared as a release asset alongside the binary ZIP. It must actually be accessible at the same release before public binary distribution. No fictional multi-year written source offer is made.
 
 Detailed bilingual instructions: [SOURCE_ACCESS_DE_EN.md](SOURCE_ACCESS_DE_EN.md). Exact source manifest and wheel provenance accompany the package. Source-derived notices cover all identified candidate embedded components, even where precise optional build features cannot be inferred from a stripped binary; this avoids dropping notices solely because a Python import is absent.
 

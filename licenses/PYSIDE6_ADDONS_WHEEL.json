@@ -1,0 +1,11 @@
+{
+  "source": "https://pypi.org/pypi/PySide6-Addons/6.12.0/json",
+  "url": "https://files.pythonhosted.org/packages/02/41/ba3d52fe2acd942ebf71eb02b3bdf0897f7f6f4ce8f52289cb50228e48d3/pyside6_addons-6.12.0-cp310-abi3-win_amd64.whl",
+  "wheel": "pyside6_addons-6.12.0-cp310-abi3-win_amd64.whl",
+  "bytes": 40522402,
+  "sha256": "98d8d62010da6605344cee83e5c96fb846170a1f2d924523f10f5d92078b02b0",
+  "payload_matches": {
+    "PySide6/QtWebSockets.pyd": "a4037dd4ee18c2e45a4e83c966435af1c72a41f5c2f3ea703312782732de36d8",
+    "PySide6/Qt6WebSockets.dll": "a4062102e1ee29ef2c943052e8e2b0275e2ca94eeb8eb467d830574289afdea5"
+  }
+}

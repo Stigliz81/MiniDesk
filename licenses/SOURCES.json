@@ -1,0 +1,818 @@
+[
+  {
+    "file": "Python-LICENSE.txt",
+    "origin": "Versioned upstream source for RC8",
+    "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.11/LICENSE"
+  },
+  {
+    "file": "psutil-LICENSE",
+    "origin": "psutil 7.2.0",
+    "sha256": "c7adc4d5d1337a548b967421f1fbe258b93033a0417708fd6f4e38f8ecbceb80"
+  },
+  {
+    "file": "pyinstaller-COPYING.txt",
+    "origin": "pyinstaller 6.22.3",
+    "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+  },
+  {
+    "file": "LGPL-3.0.txt",
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-3.0-only.txt",
+    "sha256": "996af0513df21f7496288951c41428a03c174e9e4a9d63665c57d670f845ccb1",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "GPL-3.0.txt",
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt",
+    "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "Apache-2.0.txt",
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-2.0.txt",
+    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "OpenSSL-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.10/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "OpenSSL-AUTHORS.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.10/AUTHORS.md",
+    "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "Expat-COPYING.txt",
+    "url": "https://raw.githubusercontent.com/libexpat/libexpat/R_2_11_0/expat/COPYING",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "libffi-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/libffi/libffi/v3.4.4/LICENSE",
+    "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "zlib-ng-LICENSE.md",
+    "url": "https://raw.githubusercontent.com/zlib-ng/zlib-ng/2.2.5/LICENSE.md",
+    "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "zstd-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/facebook/zstd/v1.6.0/LICENSE",
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "bzip2-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython-source-deps/bzip2-1.0.8/LICENSE",
+    "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "xz-COPYING.txt",
+    "url": "https://raw.githubusercontent.com/tukaani-project/xz/v5.2.5/COPYING",
+    "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c",
+    "revision_note": "versioned or canonical licence text"
+  },
+  {
+    "file": "CPython-external-dependencies.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.11/PCbuild/get_externals.bat",
+    "sha256": "37a3b52c79042af9e57cdb3e9b9744a05c4f17859ef32a65daf8f698d4373754",
+    "revision_note": "versioned or canonical licence text",
+    "origin": "Versioned upstream source for RC8"
+  },
+  {
+    "file": "Qt-third-party-reference.txt",
+    "url": "https://doc.qt.io/qt-6/licenses-used-in-qt.html",
+    "sha256": "f5f3de6eff8b694f1626f46661bc7dc5e505e81e6269d0ba511de896f88cf70b"
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-blake2.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-blake2.html",
+    "sha256": "66e366f08615160a5663d8b213cfdf5fabf093973659cc5f5781a287da447db3",
+    "upstream_document_sha256": "e3092b0d857867fcc6e1ecf7382a0624f96afbf8558bdd44b3ba9872bd460378",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-doubleconversion.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-doubleconversion.html",
+    "sha256": "fc442426f0649c037f738f648c88b07a10be20c3ac4c9306f4efdbf5a5e6cca1",
+    "upstream_document_sha256": "f7e844ecc5a777a788cf5a41c3248098960dea047dde341ada5e1709337c6b88",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-easing.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-easing.html",
+    "sha256": "d0c978016750b6f5030959cd391cfaf0094ce1019908926e4eafa0df2d073f94",
+    "upstream_document_sha256": "2300b6737d4f2be0f3cbf9071d454b7364f3ba21e9eae48b03be7e10e04198c0",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-forkfd.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-forkfd.html",
+    "sha256": "0e1411e95052925451274e5542c9d2a4b6dadf30b7d2b4234cfb89e08a04af94",
+    "upstream_document_sha256": "fb2e577a3340a047eab8da43da557dd8efb795df49a2ba465a8fbabb0b345516",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-md4.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-md4.html",
+    "sha256": "12ab56d1964764ca0318cc413137ab59f9b2fe78f51a0bbfca7f3a467bf0a928",
+    "upstream_document_sha256": "68843e9e30cbf8e67d8cf137cc7f77d0236f35d573c136a590e01b6c6748814d",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-md5.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-md5.html",
+    "sha256": "484a98996a626fbacb555149bb8f7e23aace6f21b2caa1021ef481b15ddad0a7",
+    "upstream_document_sha256": "74f01a980d3a5396941bd785af994f5988e4c16126b6f2635be25c56121b390a",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-pcre2-sljit.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-pcre2-sljit.html",
+    "sha256": "f4eb31f451d4b60ceedc995ab1d798d72e601a2fe95e79702e996085687f11b7",
+    "upstream_document_sha256": "e1aab294a1b07aa43251caed51f4448a75637dfa8a75cfba2634dc65a0061631",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-pcre2.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-pcre2.html",
+    "sha256": "5a432870d05898129d98909c5a2c793b4611f9b926dd8c159ceb836b33287ed9",
+    "upstream_document_sha256": "71666d2f36cf9ea24d5e16c8236729e4eb7fcaf498f6ddbad20f8985dc878997",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-qeventdispatcher-cf.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-qeventdispatcher-cf.html",
+    "sha256": "54099a1b59be1a44c8f3705ed3b3fc212381e2403b33f8e3706dc42b10fb86f9",
+    "upstream_document_sha256": "3510c3e05d1f5c618cfdc1f84e91e9d75cf7fcc54af73dca604009d087e686db",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-rfc6234.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-rfc6234.html",
+    "sha256": "659ebc2c1190740af39b498271954b726bec2db8850ae28b8e954acbab92de8f",
+    "upstream_document_sha256": "6389b1b868bfb807530f7b329344560f54e407afd1c71c28018a865aa2a7997a",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-sha1.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-sha1.html",
+    "sha256": "31b824f4557b71ba77a86eb421377b1730503f93b9676f6a51afa5c1c9b437e5",
+    "upstream_document_sha256": "44c5eb3a79cf07d4d2d2e2dcba6f9df5f8e648735cdf8b52341aa0f500db5fbe",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-sha3-endian.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-sha3-endian.html",
+    "sha256": "aca150c226dd3b201a4286c3470505092aa6ac5aab4fb2dffbd4922f2b72dde7",
+    "upstream_document_sha256": "fb64e26629a6ef0062bbfe17d665aa99b061c7477db2a41988430dadfdf58750",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-sha3-keccak.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-sha3-keccak.html",
+    "sha256": "3ef841cc02e5e70f2b4d7fca9a900947bf1581ee15f55b51be7fe1e9a055b4fd",
+    "upstream_document_sha256": "632754c5c76d78612874af4bbc926b2e7efb64ecc87c3b4bf264f29f7ecd86df",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-siphash.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-siphash.html",
+    "sha256": "0306c588119959a19a4e7885b052e8036c4358bd8003ec3679a51569a631e20e",
+    "upstream_document_sha256": "3c637f5319c33d43ece28b2c15e47046072a7d532a5cb7767dbe40e2a745b024",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-tika-mimetypes.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-tika-mimetypes.html",
+    "sha256": "f8987166265887c7a4347765e9857bd226ae38f827483db45c3ab245c7d6a566",
+    "upstream_document_sha256": "b0d1e85ab6dcf608a5b57a8a308e8cb9997c9e9daa26f1be1415427fbd2dc164",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-tinycbor.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-tinycbor.html",
+    "sha256": "e6488423b771171f77dd90d70d16876532e7b5e441769f0271d3b482ba7df542",
+    "upstream_document_sha256": "e109ef0416901192817956f6a778f8e064fc193ee956447c176887a82fdfe31f",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-tlexpected.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-tlexpected.html",
+    "sha256": "1ca8be361f28b80be287d401e813c0848d695d94a5832e8168b6caa51706c934",
+    "upstream_document_sha256": "997caf280206e36ca156175f5e8bc599aa34aa362b01a253bdcd219776654708",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-unicode-character-database.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-unicode-character-database.html",
+    "sha256": "b3a3259d874b9871db38b7310bbd6669d6c17c1a7f569460bf8f063fa6e1f3ba",
+    "upstream_document_sha256": "aa1a8affa2ae1814efac4a022a4bebe5bb153c7389c404e9c0e974cc7958733d",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-unicode-cldr.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-unicode-cldr.html",
+    "sha256": "17af2e9d1ef0586a5b1072e10dc31638d1e9f0bc054a825f026d7a91d7b4f0ac",
+    "upstream_document_sha256": "2791e5673ac12672990bef5a4d8d1d383ad528dc827a53440b828cabdfc4c762",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtcore-attribution-zlib.txt",
+    "url": "https://doc.qt.io/qt-6/qtcore-attribution-zlib.html",
+    "sha256": "15012f02e0b7be9c5f4c913d333bcb13ffe66a5fc3edaf6cf3e15c4e7d367cbc",
+    "upstream_document_sha256": "ddb1332d9baa9b5bf3dc5b8e3da7dcd96bc404cac46393e17e68938e64d1260f",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-aglfn.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-aglfn.html",
+    "sha256": "cfe7fcfba141ab0289e5de7124bac906c282de3e4a1fe257924b3d62c71a481d",
+    "upstream_document_sha256": "84b55313230d0a939e71b22a782d4ac7e1515157733a2d11401f7fe7465fe67b",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-android-native-style.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-android-native-style.html",
+    "sha256": "fb3de148e1210ce726518a2f90cfa5bbc9e8783699a65867c6dd01dee9084d6d",
+    "upstream_document_sha256": "aa2e458c7eb5e9d0e6213337c5c8d27df8271ac66f151929f2c35763ad1ddede",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-cocoa-platform-plugin.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-cocoa-platform-plugin.html",
+    "sha256": "4ad6d8dc57bcdb4b43da97a48260bb32c25d7a35da784db96a9c846d164d8a04",
+    "upstream_document_sha256": "ec0c9f3f2898dd02bc43cc242ed01f478804a9e7c85c93f81e4ab14a599b2bf3",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-d3d12memoryallocator.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-d3d12memoryallocator.html",
+    "sha256": "74aafb6440565157c19545a9d2ed535aab85914556e911d894c757806ca61952",
+    "upstream_document_sha256": "e804441e4a06064396c64d59cced7365a7cf8a0e86c323db64e842e68ae67ff7",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-dejayvu.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-dejayvu.html",
+    "sha256": "509d20a1ec6da0f33292c488ace11974fa3d2e302fe2b291e12f4c7f185ab668",
+    "upstream_document_sha256": "9517cde702cf92cf7bdebc4d2dc87386d31d60756f40a080d823a084f5ac14a8",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-emoji-segmenter.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-emoji-segmenter.html",
+    "sha256": "5f5bdb4bdcd6387ada077d90e364343d6bc1727fd46df4fa0b69274341dfeeed",
+    "upstream_document_sha256": "51cde7ae6bf492338dcdd22ae82f6205b10aae12ead9bcb78554da8ab7cb0b9f",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-freetype-bdf.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-freetype-bdf.html",
+    "sha256": "c5f3bbdef32a08dd8ae8c6fea95b28879e683e59556ea664c7917ea992d0a397",
+    "upstream_document_sha256": "c3b708445f7ecbe7270952b9fa42c0dd2feee188a0b90799f6a1ce7cc98df417",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-freetype-pcf.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-freetype-pcf.html",
+    "sha256": "84e397d10311b57e3ea0720ce4663b52c87db2a52bbac0416abd176528a21a44",
+    "upstream_document_sha256": "6a67abac65b319d5769e457676bea5d125dfda06b6a7ff326c0d7d237da48f36",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-freetype-zlib.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-freetype-zlib.html",
+    "sha256": "eedddc55307182f741a60a65762aa35bb8413ff900dfdfff38082b589868994b",
+    "upstream_document_sha256": "f8a81be189d1a45c1a97fc782aed6787432ca89354ea265d9a06cb120c788b2c",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-freetype.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-freetype.html",
+    "sha256": "cd8461ee615fb1e320f5ef9ad6085005d91ab8e3fb59a15bd5aaeead77174dc5",
+    "upstream_document_sha256": "a0ee18cd875b4a0188a9c343d3686fd3fc4baa369b60242c1dfadbb337894ea4",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-grayraster.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-grayraster.html",
+    "sha256": "bda96108b634022ceb9839ec9cecddb5e47176e40742f4dbcb8526346f7cc191",
+    "upstream_document_sha256": "ab886bdc562706610b4f6dd0981fed5f87bfa9c2504d0d7cbef92f0734df112b",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-harfbuzz-ng.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-harfbuzz-ng.html",
+    "sha256": "1d177bdcd696c0cf19ad5a45e97403cc04e9c67d7bae869525c5bb663d67ff91",
+    "upstream_document_sha256": "67ed724619b820e6fcfb3a0f2cd7df3f84542e693239014081c843cd75e640e5",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-icc-srgb-color-profile.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-icc-srgb-color-profile.html",
+    "sha256": "c4dfe8bbc63c1749ac63de266db2d98f5e00f12c8b92e5977d9315a062564478",
+    "upstream_document_sha256": "2ecb637312d9f522c3e3c207c96b39ac172411e3cb98f0a6835c6da84340c99c",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-libjpeg.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-libjpeg.html",
+    "sha256": "c830368bada4d7f4357a9f2e32eca2f1bd86877a7711879ec8fdac4bca04359f",
+    "upstream_document_sha256": "35c72526d9e937758576a5f16fedfee306d2f6f274088561b340ed04a18c0e56",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-libpng.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-libpng.html",
+    "sha256": "e3fc05063158558521157ed4875efb979b23082f6cf9247f49d852e8c6c1802c",
+    "upstream_document_sha256": "9ec6d5f9b33c0bcd6c4b81122a533b88cbee49c983981527a082d5589e00d780",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-md4c.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-md4c.html",
+    "sha256": "9919727e62af7ec81d49244cf11780f65c0f46159a836a23082b3143f0baf01a",
+    "upstream_document_sha256": "95501a73a53ffff1fd22d420abd466a0ba83d021764d855c14914801b78b7519",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-opengl-es2-headers.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-opengl-es2-headers.html",
+    "sha256": "d8fd7651e11adc4601410f1428f0b8874a3840f2c926f9e98368ad183a2a1a52",
+    "upstream_document_sha256": "ef33b009645d7f87c52a0b51def5731147b0b4c59c03f5b351f88a0ab6974d3a",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-opengl-headers.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-opengl-headers.html",
+    "sha256": "1b8c623e2866f1372830abefb0fa69b270268a85377c774817c152f07675313e",
+    "upstream_document_sha256": "e23fcff62c6fc0e16c03e042ee2e47bdde486522ae1703f0210f2e3918650e4c",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-pixman.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-pixman.html",
+    "sha256": "3361c68a5011228fb909348b8bc08fa6179a98cc725730ca585db34ea65d90ed",
+    "upstream_document_sha256": "5b3b6a2dd7db6c2ec69ec5e995a79835691673d27ec554486f8986b2f4310a32",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-rhi-miniengine-d3d12-mipmap.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-rhi-miniengine-d3d12-mipmap.html",
+    "sha256": "100cdd75d94bffffd51ee1955e61795f81d8f691e9b8c1d21f8296360649daa3",
+    "upstream_document_sha256": "2b77989967398ee245dff53ca4272f9ad79039ac787417e97d2831b04d777b5d",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-smooth-scaling-algorithm.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-smooth-scaling-algorithm.html",
+    "sha256": "0aba9ba650c7233697e0e4674162e9f400886da16a34ba48bfd6fe80af90d9e6",
+    "upstream_document_sha256": "946c6f288f46ff28e9b43930b813384efd00251390ab6f16d09070d976d549be",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-vulkan-xml-spec.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-vulkan-xml-spec.html",
+    "sha256": "6f3472c0cc4d153977d9b418bf5a6aded00dfd06bde3f4074e5f0889c8c1a3ab",
+    "upstream_document_sha256": "f3f042a81db977e89351d2409348727580667a60eae9249ef7b1ebd17c0be3ee",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-vulkanmemoryallocator.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-vulkanmemoryallocator.html",
+    "sha256": "b702a91e6cfede7a3dfc5eb40c6fccc0b6e19d8f9f66cf604506f20bde22c83c",
+    "upstream_document_sha256": "ca54f612fa8b97abd338308e67940ca44d7b3b9bc55868438c99c05e89ee988c",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-webgradients.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-webgradients.html",
+    "sha256": "c39c0368d1458f36035e7fde507474b05dcff75d60947f90934246689cdf39f5",
+    "upstream_document_sha256": "915f55ec16ebff896a74692c5eef5ca45f6af8c7dc2f4dc2ac2a92a1fe5f9df2",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-wintab.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-wintab.html",
+    "sha256": "2b940bcca1f20a78479b10204649c99aa9c80d8648ce3c287bbab6e1342d5417",
+    "upstream_document_sha256": "2df10517aaaba05291eb05cf361ec00690e14244f2fff241a120654c78671b97",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-xcb-xinput.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-xcb-xinput.html",
+    "sha256": "ea019abf20e9790d99a7af38cba1505ddba78faaaf4f90b6cd26e9217315cda2",
+    "upstream_document_sha256": "4f9082895e6afc8b56f0a2c25b411180887e58b27db9ee807c79770c584edf61",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtgui-attribution-xserverhelper.txt",
+    "url": "https://doc.qt.io/qt-6/qtgui-attribution-xserverhelper.html",
+    "sha256": "52eac3c4a22ccc8b3f17a4ae25c743f669a39a457705e4213f9d274e51b69ab2",
+    "upstream_document_sha256": "fd6f484c84be899d82d003475a900cdd7ed4ca6c648a1f0d070e35c7eb759aab",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtimageformats-attribution-libtiff.txt",
+    "url": "https://doc.qt.io/qt-6/qtimageformats-attribution-libtiff.html",
+    "sha256": "b25bfb655b73d045ecb10f809c3a00e1232a5eba8a28e75a00108861b4882045",
+    "upstream_document_sha256": "7242ce571e4b177c4eb899f46eedf4d7c3d82d26ac03992774022eae61d7009c",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtimageformats-attribution-libwebp.txt",
+    "url": "https://doc.qt.io/qt-6/qtimageformats-attribution-libwebp.html",
+    "sha256": "918fc15caea4294557c339eeb0bf656493f25bec447d0081327ea332d725cde8",
+    "upstream_document_sha256": "80c7635aa866cc820023fd0e777d3f003b11440980a785f01f8e2d1f7147dbff",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtnetwork-attribution-libpsl.txt",
+    "url": "https://doc.qt.io/qt-6/qtnetwork-attribution-libpsl.html",
+    "sha256": "512fcf661ea9cb95f73ac9da82e599ab6f53a9fb6b85e3cbe6162c09178c5d7f",
+    "upstream_document_sha256": "0475f8d9a509ab3988806877ef3cef35f249a9294f247af78fa86bdda1f83f16",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "qt-attributions/qtnetwork-attribution-psl-data.txt",
+    "url": "https://doc.qt.io/qt-6/qtnetwork-attribution-psl-data.html",
+    "sha256": "43cff26286ad59d7e4048efd6d9df557ff9ad2fd9947bc4c55c5ee0c73d9848c",
+    "upstream_document_sha256": "beff6a136244f6c849b681704036956894ef7c76159924cd3b9d573d26f3cbf3",
+    "exact_binary_build_match": false
+  },
+  {
+    "file": "SOURCE_ACCESS_DE_EN.md",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "6ec194eb37d7533c379823001cda357d365240290532ff3d4886196a98933ec8"
+  },
+  {
+    "file": "UPSTREAM_SOURCES.json",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "d92a244596a14667cf92e154aa17ad133b433e6cbaeb39d7ae3da4eabffa88d3"
+  },
+  {
+    "file": "WHEEL_PROVENANCE.json",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "b3c8cee0c4d7f463b35bd361ecea4a5818d03c6c3458c0bf62a2e347c2c0e7ba"
+  },
+  {
+    "file": "MICROSOFT_RUNTIME_FILES.json",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "96243f3ada070214309126209d0d053ed1507180458f01638774768c561420fc"
+  },
+  {
+    "file": "SOURCE_THIRD_PARTY_INDEX.json",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "f1a0af99843f81c6561fb6524d31dcef6e7a51b9f884ff37c9fb065f16ab7ca8"
+  },
+  {
+    "file": "upstream-source-notices/0676e30827684487.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+  },
+  {
+    "file": "upstream-source-notices/197d8a73ffee0d6b.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+  },
+  {
+    "file": "upstream-source-notices/1ccf09bf2f598308.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
+  },
+  {
+    "file": "upstream-source-notices/2b1f5d615382a151.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "2b1f5d615382a151af3eb71462ad17d89e2efee8fa7664058d35d3d9237ebb19"
+  },
+  {
+    "file": "upstream-source-notices/2e484f3c26ff5008.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
+  },
+  {
+    "file": "upstream-source-notices/3a946598a9f674d4.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd"
+  },
+  {
+    "file": "upstream-source-notices/3c6ba0b5bfa78305.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
+  },
+  {
+    "file": "upstream-source-notices/40818155548ff41c.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "40818155548ff41c67d3a40edf355e9658992b292c227f4c1147425cedc746c6"
+  },
+  {
+    "file": "upstream-source-notices/4103f471877ed0ba.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "4103f471877ed0bae500752c5fcd7ecca409d4a4a8dc2ad40437daba60f1a2bc"
+  },
+  {
+    "file": "upstream-source-notices/46b3cbfa2f2946b9.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "46b3cbfa2f2946b93291506351e9be1dd0a28d2a53260f5aa488abd36fbeca9d"
+  },
+  {
+    "file": "upstream-source-notices/46cde7dc11e64c78.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+  },
+  {
+    "file": "upstream-source-notices/4a51cf7f724f51be.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "file": "upstream-source-notices/4af93c12062c5805.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+  },
+  {
+    "file": "upstream-source-notices/5478a2f36b736e13.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68"
+  },
+  {
+    "file": "upstream-source-notices/5aec868f669e384a.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+  },
+  {
+    "file": "upstream-source-notices/5f216505c0f6ea32.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb"
+  },
+  {
+    "file": "upstream-source-notices/5f618873b0cdd1e8.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "5f618873b0cdd1e84c611c5529212c2524bfc887bdfd7d1f3b568bad3c649612"
+  },
+  {
+    "file": "upstream-source-notices/6938597bfdeca0db.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "6938597bfdeca0db191a8f9ede52eaf2482c2c71a0094c084747a1235f9958fe"
+  },
+  {
+    "file": "upstream-source-notices/7717a874ab6a950c.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "7717a874ab6a950ca55f6144efb934a086d16a7c9935d137eeb46afe96bd03fd"
+  },
+  {
+    "file": "upstream-source-notices/7a083b136e64d064.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+  },
+  {
+    "file": "upstream-source-notices/7ccebd514aaabc86.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "7ccebd514aaabc86192f957d773cebf06577c12fe9f25ecd419c6cac5da7a14c"
+  },
+  {
+    "file": "upstream-source-notices/8172d52f3b7bba7d.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "8172d52f3b7bba7d10af2f9134c63d0f699ba6b20a47e35f5ac45654c500bfd7"
+  },
+  {
+    "file": "upstream-source-notices/846d97c8b74ccaa9.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "846d97c8b74ccaa92b9ad031140a04363b3b3985f318094552f297b8bda1c68e"
+  },
+  {
+    "file": "upstream-source-notices/92fac99458f1754b.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "92fac99458f1754b73edf50f9c9983e0efaa06ad96e2afd5e538c79f45b4b191"
+  },
+  {
+    "file": "upstream-source-notices/942c4f2a80394d3f.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "942c4f2a80394d3f53599b8382e9f27349b95c45d92b69b84f26d404f4dd74a5"
+  },
+  {
+    "file": "upstream-source-notices/9be732e45b638c74.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "9be732e45b638c74f9c0e5248541dd54dc7e8e9a5545df96b5c4b7c9ac0c68ba"
+  },
+  {
+    "file": "upstream-source-notices/9e34ff47b3a44814.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+  },
+  {
+    "file": "upstream-source-notices/a216b01291eb38fc.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "a216b01291eb38fc1af93cfccf1fc67b48d9923612e517c2a695e95b3f03c22c"
+  },
+  {
+    "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+  },
+  {
+    "file": "upstream-source-notices/ad90aa08bb1a9b70.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "ad90aa08bb1a9b7056aa51e2e215b36630855457cde5dffd36aa0faa7b169f24"
+  },
+  {
+    "file": "upstream-source-notices/ba8f810f2455c2f0.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+  },
+  {
+    "file": "upstream-source-notices/bdb0a645ea18c605.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+  },
+  {
+    "file": "upstream-source-notices/bf543cdda1186447.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
+  },
+  {
+    "file": "upstream-source-notices/c9bff75738922193.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+  },
+  {
+    "file": "upstream-source-notices/cb5aedb296c5246d.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+  },
+  {
+    "file": "upstream-source-notices/cf234c4188d77340.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "cf234c4188d773406f640bf89be680d9288f40ff96901c70d643fcea96ad46df"
+  },
+  {
+    "file": "upstream-source-notices/cf248820bf117837.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "file": "upstream-source-notices/d30937367d5413e7.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc"
+  },
+  {
+    "file": "upstream-source-notices/d7e3139972874dc8.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+  },
+  {
+    "file": "upstream-source-notices/e4e792f29e66750f.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "e4e792f29e66750f2e410fd7b50a567652c180f6ee15e1a4dfa0bb5cde524537"
+  },
+  {
+    "file": "upstream-source-notices/e5bdc4b568f0016d.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "e5bdc4b568f0016df16652c4769bafde76641b61409149100ee53b708c8f1219"
+  },
+  {
+    "file": "upstream-source-notices/e9e5b9f66d21c0e8.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+  },
+  {
+    "file": "upstream-source-notices/ec72eebd63261651.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "ec72eebd6326165156787da828caaa18386489387aefaa073c9bd40b8b2a400e"
+  },
+  {
+    "file": "upstream-source-notices/ed71cfca021790f7.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "ed71cfca021790f74094e9810f42e31288e7f43cf00c8d9ac8d6f904124bd815"
+  },
+  {
+    "file": "upstream-source-notices/fbd6fed7938541d2.txt",
+    "origin": "Final release review; exact upstream source archives and official PyPI wheels",
+    "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+  },
+  {
+    "file": "MICROSOFT_DISTRIBUTION_REVIEW.md",
+    "origin": "Exact-file runtime review with linked Microsoft original terms",
+    "sha256": "c089b7cdeadf464a07f4590fcc147ade8b91cefea3a79db4a71dc78ec9abaf00"
+  },
+  {
+    "file": "PROVIDER_NOTICES_DE_EN.md",
+    "origin": "Actual endpoint and original provider terms review",
+    "sha256": "e33aa5c9822091bc68a4a5d8272d963e0f65417d44d75640304662c336247954"
+  },
+  {
+    "file": "MINIDESK_FREEWARE_DE_EN.md",
+    "origin": "Owner-adopted proprietary freeware terms, private and professional use; independent library rights preserved",
+    "sha256": "98295ac97212b6db00a892e146a4766f2d506707a786ca174f6a6edcfce7605d"
+  },
+  {
+    "file": "upstream-source-notices/82775191bc05f85b.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "82775191bc05f85b40404d77bb69b1edeaeb4033f48387e9e5eab4dd67f5d6f1"
+  },
+  {
+    "file": "upstream-source-notices/2fed6f252ca4a7e8.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "2fed6f252ca4a7e813811de3cd3cd08183edd4138bdee909410ef6eee394e82c"
+  },
+  {
+    "file": "upstream-source-notices/3f3d9e0024b1921b.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+  },
+  {
+    "file": "upstream-source-notices/e5b349c6a98d997a.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "e5b349c6a98d997a8d0f5fcfe5cc900b1f76bbc32743674c52a70981498748c0"
+  },
+  {
+    "file": "upstream-source-notices/a9a3a17d44f18663.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "a9a3a17d44f18663160f9ae9ccb630ebdf5c3995db59327601c44a09f48a6ffb"
+  },
+  {
+    "file": "upstream-source-notices/4f740497cf8ad0e5.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+  },
+  {
+    "file": "upstream-source-notices/d0d683ae18e78fbe.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "d0d683ae18e78fbef90eb41168fb781920da2d12bf80704490f0882915c18ae0"
+  },
+  {
+    "file": "upstream-source-notices/ba6bceebcba0fdd3.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579"
+  },
+  {
+    "file": "upstream-source-notices/02aee34cd3742895.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "02aee34cd3742895297e26a81928e5af1d952d564c99eb8c04406b074ab584fb"
+  },
+  {
+    "file": "upstream-source-notices/1d7f52747a916975.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
+  },
+  {
+    "file": "upstream-source-notices/1cb448f5e2e6d3ac.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
+  },
+  {
+    "file": "upstream-source-notices/1f2786e2c5befeb4.txt",
+    "origin": "Original exact-version source archive licence/copyright file; see SOURCE_THIRD_PARTY_INDEX.json",
+    "sha256": "1f2786e2c5befeb4dcba6638db6528bf96ef5d2cf24bc85ab5a81ef00abef59d"
+  },
+  {
+    "file": "SUPPORT_DE_EN.md",
+    "origin": "Owner-confirmed local support information",
+    "sha256": "01cbf2a02c90dfdbb1fbe5d611efd08963766b820ea3fd774dc06e5e8ba381cf"
+  },
+  {
+    "file": "Microsoft/community.docx",
+    "origin": "Official Microsoft Visual Studio 2026 / VC v14 terms; see MICROSOFT_APPLOCAL_FILES.json for original URL and DOCX hash",
+    "sha256": "02ac07637f4a513a807cd3721c7620433fc483bc049d25784b0c10c54b05e1fb"
+  },
+  {
+    "file": "Microsoft/community.txt",
+    "origin": "Official Microsoft Visual Studio 2026 / VC v14 terms; see MICROSOFT_APPLOCAL_FILES.json for original URL and DOCX hash",
+    "sha256": "ef616cae10d627cdc97238749de23ba1fcae68c329879c7b63ec65bfadc89c0b"
+  },
+  {
+    "file": "Microsoft/runtime.docx",
+    "origin": "Official Microsoft Visual Studio 2026 / VC v14 terms; see MICROSOFT_APPLOCAL_FILES.json for original URL and DOCX hash",
+    "sha256": "08651651a7602fc7c0e2763de0fde1ff9f868df2780597cd1775ee9d6441c783"
+  },
+  {
+    "file": "Microsoft/runtime.txt",
+    "origin": "Official Microsoft Visual Studio 2026 / VC v14 terms; see MICROSOFT_APPLOCAL_FILES.json for original URL and DOCX hash",
+    "sha256": "fcd3649a1ea1ed04d849521aca4950ca3db98b3a69f542b51d94cf71f4f17b64"
+  },
+  {
+    "file": "MICROSOFT_APPLOCAL_FILES.json",
+    "origin": "Targeted app-local runtime provenance / component conditions",
+    "sha256": "11b83914793c9fd87ad1a63da887061790fa7f17349a6600f4939e59904df610"
+  },
+  {
+    "file": "MICROSOFT_RUNTIME_TERMS_DE_EN.md",
+    "origin": "Targeted app-local runtime provenance / component conditions",
+    "sha256": "4b6e05bcbd4250c7544ce66367b1e12e14f0ad7477a824475d8897310e52b452"
+  }
+]

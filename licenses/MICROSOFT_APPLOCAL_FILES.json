@@ -1,0 +1,91 @@
+{
+  "source_relative_to_program_files": "Microsoft Visual Studio/18/Community/VC/Redist/MSVC/14.51.36231/x64/Microsoft.VC145.CRT",
+  "product": "Visual Studio Community 2026",
+  "installation_version": "18.11.12328.437",
+  "channel": "VisualStudio.18.Release",
+  "is_prerelease": false,
+  "entitlement_basis": "Individual developer working on own application, Visual Studio Community 2026 Individual License and Distributable Code; REDIST covers VC/redist subfolders. No commercial licence assumed.",
+  "source_not_system32": true,
+  "architecture": "AMD64",
+  "files": {
+    "msvcp140.dll": {
+      "version": "14.51.36247.0",
+      "bytes": 643512,
+      "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca"
+    },
+    "msvcp140_1.dll": {
+      "version": "14.51.36247.0",
+      "bytes": 35768,
+      "sha256": "206c931bf90fdad8816de3b5e2ef80b2bcaa9406c89ecc05fe6fddffe251e982"
+    },
+    "msvcp140_2.dll": {
+      "version": "14.51.36247.0",
+      "bytes": 274872,
+      "sha256": "d50d7883f20d1dc6191768d3746f52dd9cac89c346ffaed5be1f110c2f34a838"
+    },
+    "vcruntime140.dll": {
+      "version": "14.51.36247.0",
+      "bytes": 178616,
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+    },
+    "vcruntime140_1.dll": {
+      "version": "14.51.36247.0",
+      "bytes": 50112,
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e"
+    }
+  },
+  "authenticode": [
+    {
+      "name": "msvcp140.dll",
+      "status": "Valid",
+      "signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "thumbprint": "2650247AC56048BC7928663C02733D25898A1D6E"
+    },
+    {
+      "name": "msvcp140_1.dll",
+      "status": "Valid",
+      "signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "thumbprint": "2650247AC56048BC7928663C02733D25898A1D6E"
+    },
+    {
+      "name": "msvcp140_2.dll",
+      "status": "Valid",
+      "signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "thumbprint": "2650247AC56048BC7928663C02733D25898A1D6E"
+    },
+    {
+      "name": "vcruntime140.dll",
+      "status": "Valid",
+      "signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "thumbprint": "2650247AC56048BC7928663C02733D25898A1D6E"
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "status": "Valid",
+      "signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "thumbprint": "2650247AC56048BC7928663C02733D25898A1D6E"
+    }
+  ],
+  "documents": [
+    {
+      "name": "community",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2025/10/Visual_Studio_2026-License-Community_ENU.docx",
+      "sha256": "02ac07637f4a513a807cd3721c7620433fc483bc049d25784b0c10c54b05e1fb"
+    },
+    {
+      "name": "runtime",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2025/10/Visual-C-V14-License-Redistributable_and_Runtime_ENU.docx",
+      "sha256": "08651651a7602fc7c0e2763de0fde1ff9f868df2780597cd1775ee9d6441c783"
+    },
+    {
+      "name": "redistribution",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution",
+      "sha256": "5a33d29c5a4f61d75722ef08ef67fdfc6ce891cbcebaa38251268962925600d3"
+    },
+    {
+      "name": "general",
+      "url": "https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files",
+      "sha256": "40aef0adbca70cd67ba81c32e40ce9f75501d29c4861695e33ba36d98424ee70"
+    }
+  ]
+}

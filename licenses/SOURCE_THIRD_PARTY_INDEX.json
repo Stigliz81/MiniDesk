@@ -1,0 +1,1817 @@
+[
+  {
+    "component": "extra-cmake-modules",
+    "version": "5.84.0",
+    "license": "BSD-3-Clause",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright \u00a9 2011-2018 The KDE community",
+    "usage": "Used as part of the build system.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/cmake/3rdparty/extra-cmake-modules/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS",
+        "file": "upstream-source-notices/46cde7dc11e64c78.txt",
+        "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "KWin",
+    "version": "5.13.4",
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": [
+      "Copyright 2014 Alex Merry <alex.merry@kde.org>",
+      "Copyright 2014 Martin Gr\u00e4\u00dflin <mgraesslin@kde.org>",
+      "Copyright (c) 2006,2007 Laurent Montel, <montel@kde.org>"
+    ],
+    "usage": "Used as part of the build system.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/cmake/3rdparty/kwin/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS",
+        "file": "upstream-source-notices/46cde7dc11e64c78.txt",
+        "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "D3D12 Memory Allocator",
+    "version": "v3.1.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2019-2026 Advanced Micro Devices, Inc. All rights reserved.",
+    "usage": "Memory management for the D3D12 backend of QRhi.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/D3D12MemoryAllocator/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt",
+        "file": "upstream-source-notices/5478a2f36b736e13.txt",
+        "sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Vulkan Memory Allocator",
+    "version": "3.3.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.",
+    "usage": "Memory management for the Vulkan backend of QRhi.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/VulkanMemoryAllocator/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+        "file": "upstream-source-notices/846d97c8b74ccaa9.txt",
+        "sha256": "846d97c8b74ccaa92b9ad031140a04363b3b3985f318094552f297b8bda1c68e"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Native Style for Android",
+    "version": null,
+    "license": "Apache License 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright (C) 2005 The Android Open Source Project",
+    "usage": "Used in Android platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/android/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/android/LICENSE",
+        "file": "upstream-source-notices/4a51cf7f724f51be.txt",
+        "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "BLAKE2 (reference implementation)",
+    "version": "ed1974ea83433eba7b2d95c5dcd9ac33cb847913",
+    "license": "Creative Commons Zero v1.0 Universal or Apache License 2.0",
+    "spdx": "CC0-1.0 OR Apache-2.0",
+    "copyright": "Copyright 2012, Samuel Neves <sneves@dei.uc.pt>",
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/blake2/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/blake2/COPYING",
+        "file": "upstream-source-notices/4103f471877ed0ba.txt",
+        "sha256": "4103f471877ed0bae500752c5fcd7ecca409d4a4a8dc2ad40437daba60f1a2bc"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles",
+    "version": "3.4.0",
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright 2006-2012, the V8 project authors",
+    "usage": "Used in Qt Core. Configure with -system-doubleconversion or -no-doubleconversion to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/double-conversion/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/double-conversion/LICENSE",
+        "file": "upstream-source-notices/4af93c12062c5805.txt",
+        "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Easing Equations by Robert Penner",
+    "version": null,
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2001 Robert Penner",
+    "usage": "Used in Qt Core (QEasingCurve).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/easing/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/easing/LICENSE",
+        "file": "upstream-source-notices/92fac99458f1754b.txt",
+        "sha256": "92fac99458f1754b73edf50f9c9983e0efaa06ad96e2afd5e538c79f45b4b191"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Emoji Segmenter",
+    "version": "0.4.0",
+    "license": "Apache License 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright 2019 Google LLC",
+    "usage": "Used in QtGui for parsing complex emoji sequences. Can be configured using the -emojisegmenter option.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/emoji-segmenter/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "forkfd",
+    "version": null,
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (C) 2016 Intel Corporation\nCopyright (C) 2015 Klar\u00e4lvdalens Datakonsult AB, a KDAB Group company, info@kdab.com",
+    "usage": "Used on most Unix platforms in Qt Core.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/forkfd/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/forkfd/LICENSE",
+        "file": "upstream-source-notices/d0d683ae18e78fbe.txt",
+        "sha256": "d0d683ae18e78fbef90eb41168fb781920da2d12bf80704490f0882915c18ae0"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Freetype 2",
+    "version": "2.14.3",
+    "license": "Freetype Project License or GNU General Public License v2.0 only",
+    "spdx": "FTL OR GPL-2.0-only",
+    "copyright": [
+      "Copyright (c) 2007-2014 Adobe Systems Incorporated",
+      "Copyright (c) 2004-2026 Albert Chin-A-Young",
+      "Copyright (c) 2018-2026 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2000 Computing Research Labs, New Mexico State University",
+      "Copyright (c) 1996-2026 David Turner, Robert Wilhelm, Dominik R\u00f6ttsches, and Werner Lemberg",
+      "Copyright (c) 2004-2026 David Turner, Robert Wilhelm, Werner Lemberg and George Williams",
+      "Copyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti",
+      "Copyright (c) 2008-2026 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya",
+      "Copyright (c) 2003-2026 David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2005-2026 David Turner",
+      "Copyright (c) 2007-2026 Derek Clegg and Michael Toftdal",
+      "Copyright (c) 2007 Dmitry Timoshkov for Codeweavers",
+      "Copyright (c) 2001-2015 Francesco Zappa Nardelli",
+      "Copyright (c) 2005, 2007, 2008, 2013 George Williams",
+      "Copyright (c) 2013-2026 Google, Inc. Google Author(s) Behdad Esfahbod and Stuart Gill",
+      "Copyright (c) 2013-2022 Google, Inc.",
+      "Copyright (c) 2003 Huw D M Davies for Codeweavers",
+      "Copyright (c) 2010-2026 Joel Klinghed",
+      "Copyright (c) 1996-2026 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2003-2026 Masatake YAMATO and Redhat K.K.",
+      "Copyright (c) 2004-2026 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2019-2026 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2009-2026 Oran Agra and Mickey Gabel",
+      "Copyright (c) 2007-2026 Rahul Bhalerao <rahul.bhalerao@redhat.com>",
+      "Copyright (c) 2002-2026 Roberto Alameda",
+      "Copyright (c) 2015-2026 Werner Lemberg",
+      "Copyright (c) 2004-2026 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2019 nyorain",
+      "Copyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, George Williams, and Dominik R\u00f6ttsches",
+      "Copyright (C) 2009, 2023  Red Hat, Inc."
+    ],
+    "usage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/LICENSE.txt",
+        "file": "upstream-source-notices/bf543cdda1186447.txt",
+        "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Freetype 2 - zlib",
+    "version": null,
+    "license": "zlib License",
+    "spdx": "Zlib",
+    "copyright": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler",
+    "usage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/ZLIB-LICENSE.txt",
+        "file": "upstream-source-notices/2b1f5d615382a151.txt",
+        "sha256": "2b1f5d615382a151af3eb71462ad17d89e2efee8fa7664058d35d3d9237ebb19"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Freetype 2 - Bitmap Distribution Format (BDF) support",
+    "version": null,
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": [
+      "Copyright (c) 2000 Computing Research Labs, New Mexico State University",
+      "Copyright (c) 2001-2014 Francesco Zappa Nardelli"
+    ],
+    "usage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/BDF-LICENSE.txt",
+        "file": "upstream-source-notices/e4e792f29e66750f.txt",
+        "sha256": "e4e792f29e66750f2e410fd7b50a567652c180f6ee15e1a4dfa0bb5cde524537"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Freetype 2 - Portable Compiled Format (PCF) support",
+    "version": null,
+    "license": "MIT License and MIT Open Group variant",
+    "spdx": "MIT AND MIT-open-group",
+    "copyright": [
+      "Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg",
+      "Copyright (c) 2000-2014 Francesco Zappa Nardelli",
+      "Copyright (c) 1990, 1994, 1998 The Open Group"
+    ],
+    "usage": "Optionally used in Qt GUI and platform plugins. Configure with -no-freetype, or -system-freetype to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/PCF-LICENSE.txt",
+        "file": "upstream-source-notices/6938597bfdeca0db.txt",
+        "sha256": "6938597bfdeca0db191a8f9ede52eaf2482c2c71a0094c084747a1235f9958fe"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Gradle wrapper",
+    "version": "9.5.1",
+    "license": "Apache License 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright (C) 2025 Gradle Inc.",
+    "usage": "Needed to create Android packages",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/gradle/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/gradle/LICENSE",
+        "file": "upstream-source-notices/cf234c4188d77340.txt",
+        "sha256": "cf234c4188d773406f640bf89be680d9288f40ff96901c70d643fcea96ad46df"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "HarfBuzz-NG",
+    "version": "14.5.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": [
+      "Copyright \u00a9 2010-2022  Google, Inc.",
+      "Copyright \u00a9 2015-2020  Ebrahim Byagowi",
+      "Copyright \u00a9 2019,2020  Facebook, Inc.",
+      "Copyright \u00a9 2012,2015  Mozilla Foundation",
+      "Copyright \u00a9 2011  Codethink Limited",
+      "Copyright \u00a9 2008,2010  Nokia Corporation and/or its subsidiary(-ies)",
+      "Copyright \u00a9 2009  Keith Stribley",
+      "Copyright \u00a9 2011  Martin Hosken and SIL International",
+      "Copyright \u00a9 2007  Chris Wilson",
+      "Copyright \u00a9 2005,2006,2020,2021,2022,2023  Behdad Esfahbod",
+      "Copyright \u00a9 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.",
+      "Copyright \u00a9 1998-2005  David Turner and Werner Lemberg",
+      "Copyright \u00a9 2016  Igalia S.L.",
+      "Copyright \u00a9 2022  Matthias Clasen",
+      "Copyright \u00a9 2018,2021  Khaled Hosny",
+      "Copyright \u00a9 2018,2019,2020  Adobe, Inc",
+      "Copyright \u00a9 2013-2015  Alexei Podtelezhnikov"
+    ],
+    "usage": "Optionally used in Qt GUI. Configure with -system-harfbuzz to force the use of the system library, or -qt-harfbuzz to link statically to the library that is bundled with your Qt version.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/harfbuzz-ng/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/harfbuzz-ng/COPYING",
+        "file": "upstream-source-notices/ba8f810f2455c2f0.txt",
+        "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "sRGB color profile icc file",
+    "version": null,
+    "license": "International Color Consortium License",
+    "spdx": "LicenseRef-ICC-License",
+    "copyright": "Copyright International Color Consortium, 2015",
+    "usage": "Used in Qt Gui (Embedded into PDF/A-1b files generated by QPrinter/QPdfWriter).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/icc/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/icc/LICENSE.txt",
+        "file": "upstream-source-notices/9e34ff47b3a44814.txt",
+        "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "LibJPEG-turbo",
+    "version": "3.2.0",
+    "license": "Independent JPEG Group License and BSD 3-Clause \"New\" or \"Revised\" License",
+    "spdx": "IJG AND BSD-3-Clause",
+    "copyright": null,
+    "usage": "Used in the qjpeg image plugin. Configure with -system-libjpeg or -no-libjpeg to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/LICENSE",
+        "file": "upstream-source-notices/ba6bceebcba0fdd3.txt",
+        "sha256": "ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579"
+      },
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/ijg-license.txt",
+        "file": "upstream-source-notices/1cb448f5e2e6d3ac.txt",
+        "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
+      },
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/COPYRIGHT.txt",
+        "file": "upstream-source-notices/e5b349c6a98d997a.txt",
+        "sha256": "e5b349c6a98d997a8d0f5fcfe5cc900b1f76bbc32743674c52a70981498748c0"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "LibPNG",
+    "version": "1.6.58",
+    "license": "libpng License and PNG Reference Library version 2",
+    "spdx": "Libpng AND libpng-2.0",
+    "copyright": [
+      "Copyright (c) 1995-2026 The PNG Reference Library Authors",
+      "Copyright (c) 2000-2026 Cosmin Truta",
+      "Copyright (c) 1998-2018 Glenn Randers-Pehrson",
+      "Copyright (c) 1996-1997 Andreas Dilger",
+      "Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+      "Copyright (c) 2000-2017 Simon-Pierre Cadieux",
+      "Copyright (c) 2000-2017 Eric S. Raymond",
+      "Copyright (c) 2000-2017 Mans Rullgard",
+      "Copyright (c) 2000-2017 Gilles Vollant",
+      "Copyright (c) 2000-2017 James Yu",
+      "Copyright (c) 2000-2017 Mandar Sahastrabuddhe",
+      "Copyright (c) 1998-2000 Tom Lane",
+      "Copyright (c) 1998-2000 Willem van Schaik",
+      "Copyright (c) 1996-1997 John Bowler",
+      "Copyright (c) 1996-1997 Kevin Bracey",
+      "Copyright (c) 1996-1997 Sam Bushell",
+      "Copyright (c) 1996-1997 Magnus Holmgren",
+      "Copyright (c) 1996-1997 Greg Roelofs",
+      "Copyright (c) 1996-1997 Tom Tanner",
+      "Copyright (c) 1995-1996 Dave Martindale",
+      "Copyright (c) 1995-1996 Paul Schmidt",
+      "Copyright (c) 1995-1996 Tim Wegner"
+    ],
+    "usage": "Used in the qpng image plugin. Configure with -system-libpng or -no-libpng to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpng/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpng/LICENSE",
+        "file": "upstream-source-notices/bdb0a645ea18c605.txt",
+        "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "The Public Suffix List",
+    "version": "2026-05-14_08-35-31_UTC",
+    "license": "Mozilla Public License 2.0",
+    "spdx": "MPL-2.0",
+    "copyright": "The list was originally provided by Jo Hermans <jo.hermans@gmail.com>.\nIt is now maintained on github (https://github.com/publicsuffix/list).",
+    "usage": "Used in Qt Network to avoid setting \"supercookies\" in the cookie jar\nsupported by Qt (by the QNetworkCookieJar class).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/PSL-LICENSE.txt",
+        "file": "upstream-source-notices/3f3d9e0024b1921b.txt",
+        "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "libpsl - C library to handle the Public Suffix List",
+    "version": "664f3dc85259ec65e30248a61fa1c45b7b0e4c3f",
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright 2014-2016 The Chromium Authors. All rights reserved.",
+    "usage": "Used to compress the embedded copy of publicsuffix list and\nto lookup entries in it.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/src/LICENSE.chromium",
+        "file": "upstream-source-notices/1d7f52747a916975.txt",
+        "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "MD4",
+    "version": null,
+    "license": "Public Domain",
+    "spdx": "CC0-1.0",
+    "copyright": "Written by Alexander Peslyak - better known as Solar Designer <solar@openwall.com> - in 2001, and placed in the public domain. There's absolutely no warranty.",
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/md4/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "MD4C",
+    "version": "0.5.3",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2016-2024 Martin Mit\u00e1\u0161",
+    "usage": "Optionally used in QTextDocument if configured with textmarkdownreader.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/md4c/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/md4c/LICENSE.md",
+        "file": "upstream-source-notices/d30937367d5413e7.txt",
+        "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "MD5",
+    "version": null,
+    "license": "Public Domain",
+    "spdx": "CC0-1.0",
+    "copyright": "Written by Colin Plumb in 1993, no copyright is claimed. Ian Jackson <ian@chiark.greenend.org.uk>.",
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/md5/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "PCRE2",
+    "version": "10.48",
+    "license": "BSD 3-clause \"New\" or \"Revised\" License with PCRE2 binary-like Packages Exception",
+    "spdx": "LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception",
+    "copyright": [
+      "Copyright (c) 1997-2007 University of Cambridge",
+      "Copyright (c) 2007-2024 Philip Hazel",
+      "Copyright (c) 2010-2024 Zoltan Herczeg"
+    ],
+    "usage": "Used in Qt Core (QRegularExpression).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/LICENCE.md",
+        "file": "upstream-source-notices/197d8a73ffee0d6b.txt",
+        "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "PCRE2 - Stack-less Just-In-Time Compiler",
+    "version": "10.48",
+    "license": "BSD 2-clause \"Simplified\" License",
+    "spdx": "BSD-2-Clause",
+    "copyright": "Copyright Zoltan Herczeg",
+    "usage": "Used in Qt Core (QRegularExpression).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/LICENSE-SLJIT",
+        "file": "upstream-source-notices/5f216505c0f6ea32.txt",
+        "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Pixman",
+    "version": "0.17.12",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2009 Nokia Corporation",
+    "usage": "Used in Qt GUI on ARM NEON.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pixman/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/pixman/LICENSE",
+        "file": "upstream-source-notices/942c4f2a80394d3f.txt",
+        "sha256": "942c4f2a80394d3f53599b8382e9f27349b95c45d92b69b84f26d404f4dd74a5"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Secure Hash Algorithms SHA-384 and SHA-512",
+    "version": null,
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2011 IETF Trust and the persons identified as authors of the code.",
+    "usage": "Used in Qt Core (QCryptographicHash and QMessageAuthenticationCode)",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/rfc6234/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/rfc6234/LICENSE",
+        "file": "upstream-source-notices/7ccebd514aaabc86.txt",
+        "sha256": "7ccebd514aaabc86192f957d773cebf06577c12fe9f25ecd419c6cac5da7a14c"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Secure Hash Algorithm SHA-1",
+    "version": null,
+    "license": "Public Domain",
+    "spdx": "LicenseRef-SHA1-Public-Domain",
+    "copyright": [
+      "Copyright (C) Dominik Reichl <dominik.reichl@t-online.de>",
+      "Copyright (C) 2016 The Qt Company Ltd"
+    ],
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sha1/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Secure Hash Algorithm SHA-3 - brg_endian",
+    "version": "1.0.0",
+    "license": "BSD 2-clause \"Simplified\" License",
+    "spdx": "BSD-2-Clause",
+    "copyright": "Copyright (c) 1998-2013, Brian Gladman, Worcester, UK. All rights reserved.",
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/BRG_ENDIAN_LICENSE",
+        "file": "upstream-source-notices/2fed6f252ca4a7e8.txt",
+        "sha256": "2fed6f252ca4a7e813811de3cd3cd08183edd4138bdee909410ef6eee394e82c"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Secure Hash Algorithm SHA-3 - Keccak",
+    "version": "3.2",
+    "license": "Creative Commons Zero v1.0 Universal",
+    "spdx": "CC0-1.0",
+    "copyright": "Guido Bertoni, Joan Daemen, Micha\u00ebl Peeters and Gilles Van Assche.\nTo the extent possible under law, the implementers have waived all copyright\nand related or neighboring rights to the source code in this file.",
+    "usage": "Used in Qt Core (QCryptographicHash).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/CC0_LICENSE",
+        "file": "upstream-source-notices/1f2786e2c5befeb4.txt",
+        "sha256": "1f2786e2c5befeb4dcba6638db6528bf96ef5d2cf24bc85ab5a81ef00abef59d"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "SipHash Algorithm",
+    "version": null,
+    "license": "Creative Commons Zero v1.0 Universal",
+    "spdx": "CC0-1.0",
+    "copyright": [
+      "Copyright (C) 2012-2014 Jean-Philippe Aumasson",
+      "Copyright (C) 2012-2014 Daniel J. Bernstein <djb@cr.yp.to>",
+      "Copyright (C) 2016 Intel Corporation"
+    ],
+    "usage": "Used in Qt Core (QHash)",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/siphash/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "SQLite",
+    "version": "3.53.4",
+    "license": "SQLite Blessing",
+    "spdx": "blessing",
+    "copyright": "The authors disclaim copyright to the source code. However, a license can be obtained if needed.",
+    "usage": "Used in Qt SQL Lite plugin. Configure Qt with -system-sqlite or -no-sqlite to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/sqlite/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "TinyCBOR",
+    "version": "7.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (C) 2015-2025 Intel Corporation",
+    "usage": "Used for QCborStreamReader and QCborStreamWriter.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/tinycbor/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/tinycbor/LICENSE",
+        "file": "upstream-source-notices/3c6ba0b5bfa78305.txt",
+        "sha256": "3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "DejaVu Fonts",
+    "version": "2.37",
+    "license": "Bitstream Vera Font License",
+    "spdx": "Bitstream-Vera",
+    "copyright": [
+      "Copyright (c) 2003 by Bitstream, Inc",
+      "Copyright (c) 2006 by Tavmjong Bah",
+      "(c) American Mathematical Society"
+    ],
+    "usage": "Used for WebAssembly platform.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wasm/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wasm/DEJAVU-LICENSE",
+        "file": "upstream-source-notices/7a083b136e64d064.txt",
+        "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland KDE DBus Menu Protocol",
+    "version": "1",
+    "license": "GNU Lesser General Public License 2.1 or later",
+    "spdx": "LGPL-2.1-or-later",
+    "copyright": "Copyright 2017 David Edmundson",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/appmenu/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/appmenu/LGPL-2.1-or-later.txt",
+        "file": "upstream-source-notices/1ccf09bf2f598308.txt",
+        "sha256": "1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Color Management Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright 2019 Sebastian Wick\nCopyright 2019 Erwin Burema\nCopyright 2020 AMD\nCopyright 2020-2024 Collabora, Ltd.\nCopyright 2024 Xaver Hugl\nCopyright 2022-2025 Red Hat, Inc.",
+    "usage": "Used in the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/color-management/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Fractional Scale Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2022 Kenny Levinsen",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Fullscreen Shell Protocol",
+    "version": "unstable v1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2016 Yong Bakos\nCopyright \u00a9 2015 Jason Ekstrand\nCopyright \u00a9 2015 Jonas \u00c5dahl",
+    "usage": "Used in the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Linux Dmabuf V1 Protocol",
+    "version": "v1, version 5",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2014, 2015 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Linux Dmabuf Unstable V1 Protocol",
+    "version": "unstable v1, version 3",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2014, 2015 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Pointer Gestures Protocol",
+    "version": "unstable v1, version 2",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2015, 2016 Red Hat",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Pointer Warp Protocol",
+    "version": "version 1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2024 Neal Gompa\nCopyright \u00a9 2024 Xaver Hugl\nCopyright \u00a9 2024 Matthias Klumpp\nCopyright \u00a9 2024 Vlad Zahorodnii",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Presentation Time Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2013, 2014 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Scaler Protocol",
+    "version": "2",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2013-2014 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor API",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/scaler/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Session Management Protocol",
+    "version": "experimental V1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright 2018 Mike Blumenkrantz\nCopyright 2018 Samsung Electronics Co., Ltd\nCopyright 2018 Red Hat Inc.",
+    "usage": "Used in the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/session-management/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Tablet Protocol",
+    "version": "unstable v2, version 1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright 2014 \u00a9 Stephen \"Lyude\" Chandler Paul\nCopyright 2015-2016 \u00a9 Red Hat, Inc.",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/tablet/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Text Input Protocol v1",
+    "version": "unstable v1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2012, 2013 Intel Corporation",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Text Input Protocol v2",
+    "version": "unstable v2",
+    "license": "HPND License",
+    "spdx": "HPND",
+    "copyright": "Copyright \u00a9 2012, 2013 Intel Corporation\nCopyright \u00a9 2015, 2016 Jan Arne Petersen",
+    "usage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/text-input/v2/HPND_LICENSE.txt",
+        "file": "upstream-source-notices/8172d52f3b7bba7d.txt",
+        "sha256": "8172d52f3b7bba7d10af2f9134c63d0f699ba6b20a47e35f5ac45654c500bfd7"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Text Input Protocol",
+    "version": "unstable v3",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2012, 2013 Intel Corporation\nCopyright \u00a9 2015, 2016 Jan Arne Petersen\nCopyright \u00a9 2017, 2018 Red Hat, Inc.\nCopyright \u00a9 2018       Purism SPC",
+    "usage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Viewporter Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2013-2016 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor API",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/viewporter/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Protocol",
+    "version": "1.24.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2008-2011 Kristian H\u00f8gsberg\nCopyright \u00a9 2010-2011 Intel Corporation\nCopyright \u00a9 2012-2013 Collabora, Ltd.",
+    "usage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/wayland/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland EGLStream Controller Protocol",
+    "version": "1.1.1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2017, NVIDIA CORPORATION. All rights reserved.",
+    "usage": "Used in the Qt Wayland Compositor",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wlr Data Control Unstable V1 Protocol",
+    "version": "2",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2018 Simon Ser\nCopyright \u00a9 2019 Ivan Molodetskikht",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Primary Selection Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2015, 2016 Red Hat",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland xdg-activation Protocol",
+    "version": "unstable v1, version 1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2020 Aleix Pol Gonzalez &lt;aleixpol@kde.org&gt;\nCopyright \u00a9 2020 Carlos Garnacho &lt;carlosg@gnome.org&gt;",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland xdg-decoration Protocol",
+    "version": "unstable v1, version 1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2018 Simon Ser",
+    "usage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland Dialog Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2023 Carlos Garnacho",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland XDG Foreign Protocol",
+    "version": "1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2015-2016 Red Hat Inc.",
+    "usage": "Used in the Qt Wayland platform plugin",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland XDG Output Protocol",
+    "version": "unstable v1, version 3",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2017 Red Hat Inc.",
+    "usage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland XDG Shell Protocol",
+    "version": "1.18",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2008-2013 Kristian H\u00f8gsberg\nCopyright \u00a9 2013      Rafael Antognolli\nCopyright \u00a9 2013      Jasper St. Pierre\nCopyright \u00a9 2010-2013 Intel Corporation\nCopyright \u00a9 2015-2017 Samsung Electronics Co., Ltd\nCopyright \u00a9 2015-2017 Red Hat Inc.\n",
+    "usage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland XDG System Bell Protocol",
+    "version": "1.18",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2016, 2023 Red Hat\n",
+    "usage": "Used in the Qt Wayland Compositor, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wayland xdg-toplevel-icon Protocol",
+    "version": "version 1",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright \u00a9 2024 Matthias Klumpp 2024 David Edmundson",
+    "usage": "Used in the Qt Wayland Compositor API, and the Qt Wayland platform plugin.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt",
+        "file": "upstream-source-notices/a8341b9c90ef447a.txt",
+        "sha256": "a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Wintab API",
+    "version": null,
+    "license": "LCS-Telegraphics License",
+    "spdx": "LicenseRef-Lcs-Telegraphics",
+    "copyright": "Copyright 1991-1998 by LCS/Telegraphics.",
+    "usage": "Used in the Qt platform plugin for Windows. Configure with -no-feature-tabletevent to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/wintab/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "XCB-XInput",
+    "version": null,
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": [
+      "Copyright (C) 2001-2006 Bart Massey, Jamey Sharp, and Josh Triplett.",
+      "Copyright (C) 2006 Peter Hutterer",
+      "Copyright (C) 2013 Daniel Martin"
+    ],
+    "usage": "Used in XCB platform plugin if xcb-xinput was not present on the system\n during Qt configuration or -bundled-xcb-xinput switch was used. To force using xcb-xinput from\n the system, pass -no-bundled-xcb-xinput.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/xcb/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/xcb/LICENSE",
+        "file": "upstream-source-notices/82775191bc05f85b.txt",
+        "sha256": "82775191bc05f85b40404d77bb69b1edeaeb4033f48387e9e5eab4dd67f5d6f1"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Data Compression Library (zlib)",
+    "version": "1.3.2",
+    "license": "zlib License",
+    "spdx": "Zlib",
+    "copyright": "(C) 1995-2026 Jean-loup Gailly and Mark Adler",
+    "usage": "Optionally used in Qt Core and development tools. Configure with -system-zlib to avoid.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/zlib/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/zlib/LICENSE",
+        "file": "upstream-source-notices/d7e3139972874dc8.txt",
+        "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "tl::expected",
+    "version": "41d3e1f48d682992a2230b2a715bca38b848b269",
+    "license": "Creative Commons Zero v1.0 Universal",
+    "spdx": "CC0-1.0",
+    "copyright": "To the extent possible under law, Sy Brand has waived all copyright and related or neighboring rights to the expected library. This work is published from: United Kingdom.",
+    "usage": "Available as a private type in all Qt modules",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/corelib/global/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "QEventDispatcher on macOS",
+    "version": null,
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+    "usage": "Used in Qt Core on macOS.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/corelib/kernel/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt",
+        "file": "upstream-source-notices/e9e5b9f66d21c0e8.txt",
+        "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Apache Tika MimeType Definitions",
+    "version": "c29724782854bb5a319f4a1940d0828a58ace3f9",
+    "license": "Apache License 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright 2026 The Apache Software Foundation",
+    "usage": "Qt Core uses a copy of the Apache Tika MimeType Definitions if shared-mime-info isn't installed on the system.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/corelib/mimetypes/3rdparty/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Unicode Character Database (UCD)",
+    "version": "36",
+    "license": "Unicode License Agreement - Data Files and Software (2016)",
+    "spdx": "Unicode-3.0",
+    "copyright": "Copyright (C) 1991-2025 Unicode, Inc.",
+    "usage": "Qt Core uses data obtained from UCD files for working with characters and strings.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/corelib/text/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Unicode Common Locale Data Repository (CLDR)",
+    "version": "v48.2",
+    "license": "Unicode License v3",
+    "spdx": "Unicode-3.0",
+    "copyright": "Copyright (C) 2004-2025 Unicode, Inc.",
+    "usage": "Used in Qt Core (QTimeZone, QLocale).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/corelib/text/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "libdbus-1 headers",
+    "version": "1.13.12",
+    "license": "Academic Free License v2.1, or GNU General Public License v2.0 or later",
+    "spdx": "AFL-2.1 OR GPL-2.0-or-later",
+    "copyright": [
+      "Copyright (C) 2002, 2003 CodeFactory AB",
+      "Copyright (C) 2004, 2005 Red Hat, Inc."
+    ],
+    "usage": "Qt D-Bus uses constants and typedefs from libdbus-1 headers.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/dbus/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/dbus/LICENSE.LIBDBUS-1.txt",
+        "file": "upstream-source-notices/ad90aa08bb1a9b70.txt",
+        "sha256": "ad90aa08bb1a9b7056aa51e2e215b36630855457cde5dffd36aa0faa7b169f24"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "OpenGL Headers",
+    "version": "Revision 27684",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+    "usage": "Used on Windows and Linux in the OpenGL related headers of Qt GUI.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/opengl/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/opengl/LICENSE.KHRONOS.txt",
+        "file": "upstream-source-notices/2e484f3c26ff5008.txt",
+        "sha256": "2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "OpenGL ES 2 Headers",
+    "version": "Revision 27673",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+    "usage": "Used on Windows and Linux in the OpenGL related headers of Qt GUI.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/opengl/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/opengl/LICENSE.KHRONOS.txt",
+        "file": "upstream-source-notices/2e484f3c26ff5008.txt",
+        "sha256": "2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Anti-aliasing rasterizer from FreeType 2",
+    "version": null,
+    "license": "Freetype Project License or GNU General Public License v2.0 only",
+    "spdx": "FTL OR GPL-2.0-only",
+    "copyright": "Copyright 2000-2016 by David Turner, Robert Wilhelm, and Werner Lemberg.",
+    "usage": "Used in Qt GUI.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/painting/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/LICENSE.txt",
+        "file": "upstream-source-notices/bf543cdda1186447.txt",
+        "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Smooth Scaling Algorithm",
+    "version": null,
+    "license": "BSD 2-clause \"Simplified\" License and Imlib2 License",
+    "spdx": "BSD-2-Clause AND Imlib2",
+    "copyright": [
+      "Copyright (C) 2004, 2005 Daniel M. Duley.",
+      "(C) Carsten Haitzler and various contributors.",
+      "(C) Willem Monsuwe <willem@stack.nl>"
+    ],
+    "usage": "Used in Qt Gui (QImage::transformed() functions).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/painting/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/painting/LICENSE.QIMAGETRANSFORM.txt",
+        "file": "upstream-source-notices/46b3cbfa2f2946b9.txt",
+        "sha256": "46b3cbfa2f2946b93291506351e9be1dd0a28d2a53260f5aa488abd36fbeca9d"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "X Server helper",
+    "version": null,
+    "license": "X11 License and Historical Permission Notice and Disclaimer",
+    "spdx": "X11 AND HPND",
+    "copyright": [
+      "Copyright (c) 1987, 1988 X Consortium",
+      "Copyright 1987, 1988 by Digital Equipment Corporation, Maynard, Massachusetts."
+    ],
+    "usage": "Used in Qt GUI (QRegion).",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/painting/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/painting/LICENSE.XCONSORTIUM.txt",
+        "file": "upstream-source-notices/a216b01291eb38fc.txt",
+        "sha256": "a216b01291eb38fc1af93cfccf1fc67b48d9923612e517c2a695e95b3f03c22c"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Mipmap generator for D3D12",
+    "version": "0aa79bad78992da0b6a8279ddb9002c1753cb849",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2015 Microsoft",
+    "usage": "Compute shader for mipmap generation with Direct 3D 12",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/rhi/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/rhi/LICENSE.MiniEngine.txt",
+        "file": "upstream-source-notices/cf248820bf117837.txt",
+        "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Adobe Glyph List For New Fonts",
+    "version": "1.7",
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright 2002, 2003, 2005, 2006, 2008, 2010, 2015 Adobe Systems",
+    "usage": "Used by PDF generator to make it easier for reader applications to resolve  the original contents of rendered text.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/text/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/text/LICENSE.AGLFN.txt",
+        "file": "upstream-source-notices/40818155548ff41c.txt",
+        "sha256": "40818155548ff41c67d3a40edf355e9658992b292c227f4c1147425cedc746c6"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "XSVG",
+    "version": null,
+    "license": "Historical Permission Notice and Disclaimer - sell variant",
+    "spdx": "HPND-sell-variant",
+    "copyright": "Copyright 2002 USC/Information Sciences Institute",
+    "usage": "Used in the Qt GUI library.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/util/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/util/LICENSE.XSVG.txt",
+        "file": "upstream-source-notices/3a946598a9f674d4.txt",
+        "sha256": "3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Vulkan API Registry",
+    "version": "1.4.308",
+    "license": "Apache License 2.0 or MIT License",
+    "spdx": "Apache-2.0 OR MIT",
+    "copyright": "Copyright (c) 2015-2025 The Khronos Group Inc.",
+    "usage": "Used to dynamically generate the sources for the QVulkan(Device)Functions classes.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/gui/vulkan/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/gui/vulkan/LICENSE.txt",
+        "file": "upstream-source-notices/5f618873b0cdd1e8.txt",
+        "sha256": "5f618873b0cdd1e84c611c5529212c2524bfc887bdfd7d1f3b568bad3c649612"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Cocoa Platform Plugin",
+    "version": null,
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+    "usage": "Code used in the Qt Platform Abstraction (QPA) for macOS.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/plugins/platforms/cocoa/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/plugins/platforms/cocoa/LICENSE.COCOA.txt",
+        "file": "upstream-source-notices/e9e5b9f66d21c0e8.txt",
+        "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "cmake-runcmake-test-modules",
+    "version": "3.31.5",
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright \u00a9 2000-2024 Kitware, Inc. and Contributors",
+    "usage": "Used as part of the build system.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/testinternal/3rdparty/cmake/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/testinternal/3rdparty/cmake/Copyright.txt",
+        "file": "upstream-source-notices/0676e30827684487.txt",
+        "sha256": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Catch2",
+    "version": "2.13.10",
+    "license": "Boost Software License 1.0",
+    "spdx": "BSL-1.0",
+    "copyright": "Copyright (c) 2022 Two Blue Cubes Ltd. All rights reserved.",
+    "usage": "Used for testing of the Qt Test module.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/catch2/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/catch2/LICENSE.txt",
+        "file": "upstream-source-notices/c9bff75738922193.txt",
+        "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Cycle",
+    "version": "3.3.11",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": [
+      "Copyright (c) 2003, 2007-14 Matteo Frigo",
+      "Copyright (c) 2003, 2007-14 Massachusetts Institute of Technology"
+    ],
+    "usage": "Used in the Qt Test module.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/cycle/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/cycle/LICENSE.txt",
+        "file": "upstream-source-notices/cb5aedb296c5246d.txt",
+        "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Linux Performance Events",
+    "version": "7.0",
+    "license": "GNU General Public License v2.0 only with Linux Syscall Note",
+    "spdx": "GPL-2.0-only WITH Linux-syscall-note",
+    "copyright": [
+      "Copyright (C) 2008-2009, Linutronix GmbH, Thomas Gleixner <tglx@kernel.org>",
+      "Copyright (C) 2008-2011, Red Hat, Inc., Ingo Molnar",
+      "Copyright (C) 2008-2011, Red Hat, Inc., Peter Zijlstra"
+    ],
+    "usage": "Used on Linux and Android in the Qt Test module.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/linux/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/linux/LICENSE.txt",
+        "file": "upstream-source-notices/ed71cfca021790f7.txt",
+        "sha256": "ed71cfca021790f74094e9810f42e31288e7f43cf00c8d9ac8d6f904124bd815"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Valgrind",
+    "version": "3.25.1",
+    "license": "BSD 4-clause \"Original\" or \"Old\" License",
+    "spdx": "BSD-4-Clause",
+    "copyright": [
+      "Copyright (C) 2000-2017 Julian Seward",
+      "Copyright (C) 2003-2017 Josef Weidendorfer."
+    ],
+    "usage": "Used on Linux ond MacOS in the Qt Test module.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/valgrind/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/valgrind/LICENSE.txt",
+        "file": "upstream-source-notices/ec72eebd63261651.txt",
+        "sha256": "ec72eebd6326165156787da828caaa18386489387aefaa073c9bd40b8b2a400e"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Sbom Test Parent",
+    "version": "1.2.3",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": [
+      "Copyright (C) 2026 Sbom Test Parent Authors",
+      "Copyright (C) 2026 Sbom Test Parent Contributors"
+    ],
+    "usage": "Used for testing SBOM attribution handling.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Sbom Test Child",
+    "version": "9.9.9",
+    "license": "BSD 3-Clause New or Revised License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (C) 2026 Sbom Test Child Authors",
+    "usage": "Used for testing SBOM attribution handling.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "WebGradients",
+    "version": null,
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2017 itmeo",
+    "usage": "Used in Qt GUI to provide presets for QGradient.",
+    "source_archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtbase-everywhere-src-6.12.0/util/gradientgen/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtbase-everywhere-src-6.12.0/util/gradientgen/LICENSE.WEBGRADIENTS.txt",
+        "file": "upstream-source-notices/9be732e45b638c74.txt",
+        "sha256": "9be732e45b638c74f9c0e5248541dd54dc7e8e9a5545df96b5c4b7c9ac0c68ba"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "TIFF Software Distribution (libtiff)",
+    "version": "4.7.2",
+    "license": "libtiff License",
+    "spdx": "libtiff",
+    "copyright": "Copyright (c) 1988-1997 Sam Leffler\nCopyright (c) 1991-1997 Silicon Graphics, Inc.",
+    "usage": "Used in the qtiff image plugin if no system libtiff is found.",
+    "source_archive": "qtimageformats-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtimageformats-everywhere-src-6.12.0/src/3rdparty/libtiff/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtimageformats-everywhere-src-6.12.0/src/3rdparty/libtiff/COPYRIGHT",
+        "file": "upstream-source-notices/fbd6fed7938541d2.txt",
+        "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "WebP (libwebp)",
+    "version": "1.6.0",
+    "license": "BSD 3-clause \"New\" or \"Revised\" License",
+    "spdx": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2010, Google Inc. All rights reserved.",
+    "usage": "Used in the qwebp image plugin if no system libwebp is found.",
+    "source_archive": "qtimageformats-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "qtimageformats-everywhere-src-6.12.0/src/3rdparty/libwebp/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "qtimageformats-everywhere-src-6.12.0/src/3rdparty/libwebp/COPYING",
+        "file": "upstream-source-notices/5aec868f669e384a.txt",
+        "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Selected Material Icons",
+    "version": null,
+    "license": "Apache License Version 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright 2018 Google, Inc. All Rights Reserved.",
+    "usage": "Used in Color Palette Client example in QtDoc",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/examples/demos/colorpaletteclient/icons/qt_attribution.json",
+    "notice_files": [],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Marked (WebEngine Markdown Editor example)",
+    "version": "0.4.0",
+    "license": "MIT License",
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2011-2018, Christopher Jeffrey",
+    "usage": "Marked is used in the WebEngine MarkDown Editor example",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/markdowneditor/resources/3rdparty/MARKED-LICENSE.txt",
+        "file": "upstream-source-notices/02aee34cd3742895.txt",
+        "sha256": "02aee34cd3742895297e26a81928e5af1d952d564c99eb8c04406b074ab584fb"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Markdown.css (WebEngine Markdown Editor example)",
+    "version": "188530e4b5d020d7e237fc6b26be13ebf4a8def3",
+    "license": "Apache License 2.0",
+    "spdx": "Apache-2.0",
+    "copyright": "Copyright 2011 Kevin Burke\n    Copyright Twitter Inc.",
+    "usage": "markdown.css is used in the WebEngine MarkDown Editor example",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/markdowneditor/resources/3rdparty/MARKDOWN-LICENSE.txt",
+        "file": "upstream-source-notices/a9a3a17d44f18663.txt",
+        "sha256": "a9a3a17d44f18663160f9ae9ccb630ebdf5c3995db59327601c44a09f48a6ffb"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Tango Icon Library",
+    "version": "0.8.90",
+    "license": "Public Domain",
+    "spdx": "urn:dje:license:public-domain",
+    "copyright": "Ulisse Perusin <uli.peru@gmail.com>\nSteven Garrity <sgarrity@silverorange.com>\nLapo Calamandrei <calamandrei@gmail.com>\nRyan Collier <rcollier@novell.com>\nRodney Dawes <dobey@novell.com>\nAndreas Nilsson <nisses.mail@home.se>\nTuomas Kuosmanen <tigert@tigert.com>\nGarrett LeSage <garrett@novell.com>\nJakub Steiner <jimmac@novell.com>",
+    "usage": "Used in WebEngine SimpleBrowser example.",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/simplebrowser/data/3rdparty/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "pyside-setup-everywhere-src-6.12.0/examples/webenginewidgets/simplebrowser/data/3rdparty/COPYING",
+        "file": "upstream-source-notices/4f740497cf8ad0e5.txt",
+        "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Python",
+    "version": "3.7.0",
+    "license": "PSF LICENSE AGREEMENT FOR PYTHON 3.7.0",
+    "spdx": null,
+    "copyright": "\u00a9 Copyright 2001-2018, Python Software Foundation.",
+    "usage": "Used for Qt for Python in the signature extension.",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/sources/shiboken6/libshiboken/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "pyside-setup-everywhere-src-6.12.0/sources/shiboken6/libshiboken/bufferprocs_py37.h",
+        "file": "upstream-source-notices/7717a874ab6a950c.txt",
+        "sha256": "7717a874ab6a950ca55f6144efb934a086d16a7c9935d137eeb46afe96bd03fd"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  },
+  {
+    "component": "Python",
+    "version": "3.7.0",
+    "license": "Python License 2.0",
+    "spdx": "Python-2.0",
+    "copyright": "\u00a9 Copyright 2001-2018, Python Software Foundation.",
+    "usage": "Used for Qt for Python in the signature extension.",
+    "source_archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "source_attribution_path": "pyside-setup-everywhere-src-6.12.0/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json",
+    "notice_files": [
+      {
+        "source_path": "pyside-setup-everywhere-src-6.12.0/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/PSF-3.7.0.txt",
+        "file": "upstream-source-notices/e5bdc4b568f0016d.txt",
+        "sha256": "e5bdc4b568f0016df16652c4769bafde76641b61409149100ee53b708c8f1219"
+      }
+    ],
+    "coverage": "Conservative exact-source notice set; optional/platform-specific entries do not assert compiled features"
+  }
+]

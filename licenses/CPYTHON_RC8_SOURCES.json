@@ -1,0 +1,37 @@
+[
+  {
+    "file": "Python-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.11/LICENSE",
+    "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+  },
+  {
+    "file": "CPython-external-dependencies.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.14.11/PCbuild/get_externals.bat",
+    "sha256": "37a3b52c79042af9e57cdb3e9b9744a05c4f17859ef32a65daf8f698d4373754"
+  },
+  {
+    "file": "OpenSSL-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.10/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  {
+    "file": "OpenSSL-AUTHORS.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.10/AUTHORS.md",
+    "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e"
+  },
+  {
+    "file": "Expat-COPYING.txt",
+    "url": "https://raw.githubusercontent.com/libexpat/libexpat/R_2_11_0/expat/COPYING",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+  },
+  {
+    "file": "zlib-ng-LICENSE.md",
+    "url": "https://raw.githubusercontent.com/zlib-ng/zlib-ng/2.2.5/LICENSE.md",
+    "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee"
+  },
+  {
+    "file": "zstd-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/facebook/zstd/v1.6.0/LICENSE",
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+  }
+]

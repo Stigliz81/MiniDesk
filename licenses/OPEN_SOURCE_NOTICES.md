@@ -1,4 +1,4 @@
-# MiniDesk 1.1.1 – Open-source notices / Open-Source-Hinweise
+# MiniDesk 1.2 – Open-source notices / Open-Source-Hinweise
 
 No commercial Qt licence is assumed. Independent MiniDesk application code is proprietary freeware for private and professional use under the adopted [MiniDesk terms](MINIDESK_FREEWARE_DE_EN.md). Its source remains private. Third-party rights take precedence.
 
